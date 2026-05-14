@@ -1,0 +1,21 @@
+# Môi trường ảo Python
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# File biến môi trường (Bảo mật API Key)
+.env
+.env.local
+
+# Các file tạm của Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
